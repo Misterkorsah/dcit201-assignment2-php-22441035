@@ -7,7 +7,7 @@
 
 ## GitHub Repository
 
-[Insert your public GitHub repository URL here]
+https://github.com/Misterkorsah/dcit201-assignment2-php-22441035
 
 ## Requirements
 
